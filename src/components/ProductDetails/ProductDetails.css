@@ -1,0 +1,84 @@
+/* רקע כהה שקוף מאחורי המודאל */
+.product-details-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7); /* הגברתי מעט את שקיפות הרקע כדי שיהיה בולט יותר */
+  z-index: 999;
+  display: flex; /* הוסף Flexbox למרכוז */
+  justify-content: center; /* מרכוז אופקי */
+  align-items: center; /* מרכוז אנכי */
+}
+
+/* המודאל עצמו */
+.product-details-modal {
+  background: #fff;
+  padding: 30px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+
+  /* *** התיקון העיקרי כאן: *** */
+  position: relative; /* חובה! זה מאפשר ל-IconButton להיות ממוקם יחסית למודאל */
+
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.product-details-modal img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.product-details-modal h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #333;
+  text-align: center;
+}
+
+.product-details-modal p {
+  margin: 6px 0;
+  color: #555;
+  text-align: left;
+}
+
+.product-details-modal button {
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  margin-top: 15px;
+}
+
+.product-details-modal button:hover {
+  background: #b71c1c;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

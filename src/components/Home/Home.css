@@ -1,0 +1,11 @@
+.home-container {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .full-screen-image {
+    height: 100vh;            /* גובה מלא של המסך */
+    background-size: cover;   /* שהתמונה תכסה את כל המסך */
+    background-position: center; /* למרכז את התמונה */
+    background-repeat: no-repeat;
+  }

@@ -1,0 +1,483 @@
+{
+  "users": [
+    {
+      "id": "6cec",
+      "name": "gubhnjl",
+      "password": "111",
+      "email": "d@gmail.com",
+      "confirmPassword": "111"
+    },
+    {
+      "id": "06e4",
+      "name": "s",
+      "password": "11",
+      "email": "s@s",
+      "confirmPassword": "11"
+    },
+    {
+      "id": "c829",
+      "name": "k",
+      "password": "11",
+      "email": "s@w",
+      "confirmPassword": "11"
+    },
+    {
+      "id": "c7bb",
+      "name": "J",
+      "password": "11",
+      "email": "D@D",
+      "confirmPassword": "11"
+    },
+    {
+      "id": "c77bb",
+      "name": "Michal",
+      "password": "123",
+      "email": "D@D",
+      "confirmPassword": "123",
+      "isAdmin": true
+    },
+    {
+      "id": "c73bb",
+      "name": "David",
+      "password": "111",
+      "email": "D@D",
+      "confirmPassword": "111"
+    },
+    {
+      "id": "1870",
+      "name": "Dvora",
+      "password": "123",
+      "email": "n@d",
+      "confirmPassword": "123"
+    },
+    {
+      "id": "d57d",
+      "name": "Dvora",
+      "password": "123",
+      "email": "d@d",
+      "confirmPassword": "123"
+    },
+    {
+      "id": "6c3f",
+      "name": "shany",
+      "password": "Shany6881!",
+      "email": "sha@gmail.com",
+      "confirmPassword": "Shany6881!"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Ocean's Whisper",
+      "price": 125060,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/1.png",
+      "description": "A captivating piece that echoes the tranquility and depth of the ocean.",
+      "category": "Abstract",
+      "purchaseCount": 75
+    },
+    {
+      "id": "2",
+      "name": "Sky Serenity",
+      "price": 2500,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/2.png",
+      "description": "An ethereal painting that brings the vast and calming presence of the sky into your home.",
+      "category": "Landscape",
+      "purchaseCount": 150
+    },
+    {
+      "id": "3",
+      "name": "Forest Embrace",
+      "price": 12500,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/3.png",
+      "description": "Step into a lush, vibrant forest captured in stunning detail, offering a sense of peace and natural beauty.",
+      "category": "Nature",
+      "purchaseCount": 90
+    },
+    {
+      "id": "4",
+      "name": "Desert Mirage",
+      "price": 9100,
+      "artist": "Ethan Gold",
+      "imageUrl": "/images/productImages/4.png",
+      "description": "An evocative portrayal of the desert's mysterious and shifting beauty, perfect for a unique touch.",
+      "category": "Landscape",
+      "purchaseCount": 40
+    },
+    {
+      "id": "5",
+      "name": "City Reflections",
+      "price": 17800,
+      "artist": "Noa Stein",
+      "imageUrl": "/images/productImages/5.png",
+      "description": "A dynamic urban landscape, reflecting the vibrant energy and intricate patterns of city life.",
+      "category": "Urban",
+      "purchaseCount": 110
+    },
+    {
+      "id": "6",
+      "name": "Twilight Fields",
+      "price": 7900,
+      "artist": "Sofia Lorenzo",
+      "imageUrl": "/images/productImages/6.png",
+      "description": "Experience the soft, fading light over expansive fields, a serene and nostalgic view.",
+      "category": "Nature",
+      "purchaseCount": 60
+    },
+    {
+      "id": "7",
+      "name": "Dreamscape Horizon",
+      "price": 4800,
+      "artist": "Liam Chen",
+      "imageUrl": "/images/productImages/7.png",
+      "description": "An imaginative piece blurring the lines between dream and reality, inviting contemplation.",
+      "category": "Surreal",
+      "purchaseCount": 25
+    },
+    {
+      "id": "8",
+      "name": "Frozen Silence",
+      "price": 11700,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/8.png",
+      "description": "A stark yet beautiful representation of a frozen, silent world, capturing raw natural power.",
+      "category": "Landscape",
+      "purchaseCount": 30
+    },
+    {
+      "id": "9",
+      "name": "Rainy Alley",
+      "price": 8600,
+      "artist": "Ethan Gold",
+      "imageUrl": "/images/productImages/9.png",
+      "description": "A moody and atmospheric depiction of a rain-soaked alley, rich with urban character.",
+      "category": "Urban",
+      "purchaseCount": 85
+    },
+    {
+      "id": "10",
+      "name": "Golden Valley",
+      "price": 20500,
+      "artist": "Noa Stein",
+      "imageUrl": "/images/productImages/10.png",
+      "description": "A vibrant landscape bathed in golden light, evoking warmth and abundance.",
+      "category": "Nature",
+      "purchaseCount": 120
+    },
+    {
+      "id": "11",
+      "name": "Whispering Pines",
+      "price": 13700,
+      "artist": "Sofia Lorenzo",
+      "imageUrl": "/images/productImages/11.png",
+      "description": "Hear the silent whispers of ancient pines in this calming and detailed nature piece.",
+      "category": "Nature",
+      "purchaseCount": 70
+    },
+    {
+      "id": "12",
+      "name": "Celestial Drift",
+      "price": 9800,
+      "artist": "Liam Chen",
+      "imageUrl": "/images/productImages/12.png",
+      "description": "A cosmic journey captured on canvas, depicting stars and nebulae in a gentle, drifting motion.",
+      "category": "Space",
+      "purchaseCount": 55
+    },
+    {
+      "id": "13",
+      "name": "Emerald Shore",
+      "price": 11200,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/13.png",
+      "description": "The vivid greens of a pristine shoreline meet the blue ocean in this refreshing artwork.",
+      "category": "Landscape",
+      "purchaseCount": 95
+    },
+    {
+      "id": "14",
+      "name": "Falling Leaves",
+      "price": 5300,
+      "artist": "Ethan Gold",
+      "imageUrl": "/images/productImages/14.png",
+      "description": "A gentle and nostalgic painting of autumn leaves descending, full of warm colors.",
+      "category": "Nature",
+      "purchaseCount": 65
+    },
+    {
+      "id": "15",
+      "name": "Still Waters",
+      "price": 17900,
+      "artist": "Noa Stein",
+      "imageUrl": "/images/productImages/15.png",
+      "description": "A serene depiction of calm waters reflecting the sky, offering tranquility and peace.",
+      "category": "Landscape",
+      "purchaseCount": 100
+    },
+    {
+      "id": "16",
+      "name": "Lavender Sky",
+      "price": 10300,
+      "artist": "Sofia Lorenzo",
+      "imageUrl": "/images/productImages/16.png",
+      "description": "A romantic sky awash in soft lavender hues, creating a dreamy and artistic atmosphere.",
+      "category": "Abstract",
+      "purchaseCount": 45
+    },
+    {
+      "id": "17",
+      "name": "Mountain Breath",
+      "price": 5400,
+      "artist": "Liam Chen",
+      "imageUrl": "/images/productImages/17.png",
+      "description": "Feel the crisp air and grandeur of mountains in this powerful and inspiring landscape.",
+      "category": "Nature",
+      "purchaseCount": 35
+    },
+    {
+      "id": "18",
+      "name": "Silent Trail",
+      "price": 15100,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/18.png",
+      "description": "Follow a quiet, secluded trail through nature, a piece that invites peaceful reflection.",
+      "category": "Nature",
+      "purchaseCount": 80
+    },
+    {
+      "id": "20",
+      "name": "Crimson Sun",
+      "price": 6600,
+      "artist": "Noa Stein",
+      "imageUrl": "/images/productImages/20.png",
+      "description": "A dramatic sunset painting, with fiery crimson and orange hues dominating the horizon.",
+      "category": "Landscape",
+      "purchaseCount": 105
+    },
+    {
+      "id": "21",
+      "name": "Beyond the Mist",
+      "price": 14700,
+      "artist": "Sofia Lorenzo",
+      "imageUrl": "/images/productImages/21.png",
+      "description": "A mysterious landscape where mist obscures and reveals, sparking imagination.",
+      "category": "Abstract",
+      "purchaseCount": 70
+    },
+    {
+      "id": "22",
+      "name": "Light and Shadow",
+      "price": 8700,
+      "artist": "Liam Chen",
+      "imageUrl": "/images/productImages/22.png",
+      "description": "A study in contrasts, expertly balancing light and shadow to create depth and drama.",
+      "category": "Abstract",
+      "purchaseCount": 40
+    },
+    {
+      "id": "23",
+      "name": "Nightfall Memory",
+      "price": 19400,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/23.png",
+      "description": "A poignant painting evoking the quiet moments and soft colors of twilight.",
+      "category": "Nature",
+      "purchaseCount": 130
+    },
+    {
+      "id": "24",
+      "name": "Blue Reflection",
+      "price": 10500,
+      "artist": "Ethan Gold",
+      "imageUrl": "/images/productImages/24.png",
+      "description": "A tranquil scene featuring clear blue reflections on water, calming and meditative.",
+      "category": "Landscape",
+      "purchaseCount": 60
+    },
+    {
+      "id": "25",
+      "name": "Infinite Space",
+      "price": 6400,
+      "artist": "Noa Stein",
+      "imageUrl": "/images/productImages/25.png",
+      "description": "An expansive and inspiring artwork that explores the vastness of the cosmos.",
+      "category": "Space",
+      "purchaseCount": 20
+    },
+    {
+      "id": "26",
+      "name": "Autumn Vibes",
+      "price": 13800,
+      "artist": "Sofia Lorenzo",
+      "imageUrl": "/images/productImages/26.png",
+      "description": "Capture the essence of autumn with rich colors and cozy atmosphere in this charming piece.",
+      "category": "Nature",
+      "purchaseCount": 90
+    },
+    {
+      "id": "27",
+      "name": "Sapphire Peaks",
+      "price": 9100,
+      "artist": "Liam Chen",
+      "imageUrl": "/images/productImages/27.png",
+      "description": "Majestic peaks rendered in stunning sapphire tones, creating a breathtaking vista.",
+      "category": "Landscape",
+      "purchaseCount": 48
+    },
+    {
+      "id": "28",
+      "name": "Wild Horizon",
+      "price": 12200,
+      "artist": "Aya Nakamura",
+      "imageUrl": "/images/productImages/28.png",
+      "description": "An adventurous landscape stretching to the horizon, filled with untamed beauty.",
+      "category": "Nature",
+      "purchaseCount": 82
+    },
+    {
+      "id": "29",
+      "name": "Burning Sky",
+      "price": 7400,
+      "artist": "Ethan Gold",
+      "imageUrl": "/images/productImages/29.png",
+      "description": "A dramatic sky ablaze with fiery colors, a powerful and energetic artwork.",
+      "category": "Landscape",
+      "purchaseCount": 58
+    },
+    {
+      "id": "30",
+      "name": "Deep Woods",
+      "price": 18900,
+      "artist": "Noa Stein",
+      "imageUrl": "/images/productImages/30.png",
+      "description": "Lose yourself in the intricate details of a deep, mysterious forest, a true escape.",
+      "category": "Nature",
+      "purchaseCount": 115
+    },
+    {
+      "id": "31",
+      "name": "כג",
+      "artist": "כג",
+      "price": 123,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/PikiWiki_Israel_38527_Flower.JPG/800px-PikiWiki_Israel_38527_Flower.JPG",
+      "description": "Lose yourself in the intricate details of a deep, mysterious forest, a true escape.",
+      "category": "Nature",
+      "purchaseCount": 115
+    },
+    {
+      "id": "26b8",
+      "name": "aa",
+      "artist": "aa",
+      "price": 12321,
+      "imageUrl": "/images/productImages/30.png"
+    },
+    {
+      "id": "59a3",
+      "name": "The special product",
+      "artist": "shany",
+      "price": 140,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/PikiWiki_Israel_38527_Flower.JPG/800px-PikiWiki_Israel_38527_Flower.JPG"
+    },
+    {
+      "id": "c331",
+      "name": "בכע",
+      "artist": "גכע",
+      "price": 1245,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/PikiWiki_Israel_38527_Flower.JPG/800px-PikiWiki_Israel_38527_Flower.JPG"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev1",
+      "productId": "1",
+      "reviewerName": "Sarah K.",
+      "rating": 5,
+      "comment": "Absolutely stunning piece! The colors are vibrant and it truly brings my living room to life. Highly recommend!",
+      "date": "2024-06-12T10:00:00Z",
+      "userId": "c73bb"
+    },
+    {
+      "id": "rev2",
+      "productId": "1",
+      "reviewerName": "John D.",
+      "rating": 4,
+      "comment": "Beautiful artwork, arrived quickly and well-packaged. Only minor thing is the frame isn't as sturdy as I hoped.",
+      "date": "2024-06-11T14:30:00Z",
+      "userId": "6cec"
+    },
+    {
+      "id": "rev3",
+      "productId": "2",
+      "reviewerName": "Emily R.",
+      "rating": 5,
+      "comment": "A mesmerizing piece! It perfectly captures the tranquility of the sky. I'm very happy with this purchase.",
+      "date": "2024-06-10T09:15:00Z",
+      "userId": "06e4"
+    },
+    {
+      "id": "rev4",
+      "productId": "3",
+      "reviewerName": "Michael B.",
+      "rating": 3,
+      "comment": "The art is nice, but it looks a bit different in person than on the website. Still, a good addition.",
+      "date": "2024-06-09T18:00:00Z",
+      "userId": "c829"
+    },
+    {
+      "id": "rev5",
+      "productId": "4",
+      "reviewerName": "Olivia W.",
+      "rating": 5,
+      "comment": "Transports you to another world! The Desert Mirage is truly captivating. Fantastic quality.",
+      "date": "2024-06-08T11:45:00Z",
+      "userId": "c7bb"
+    },
+    {
+      "id": "rev6",
+      "productId": "5",
+      "reviewerName": "James L.",
+      "rating": 4,
+      "comment": "City Reflections is a cool abstract piece. It adds a modern touch to my office. Delivery was smooth.",
+      "date": "2024-06-07T16:20:00Z",
+      "userId": "1870"
+    },
+    {
+      "id": "31cc71a0-40b1-4679-80a3-313703d2f1a9",
+      "productId": "3",
+      "reviewerName": "Michal",
+      "rating": 5,
+      "comment": "very nice!",
+      "date": "2025-06-12T12:41:58.828Z",
+      "userId": "c77bb"
+    },
+    {
+      "id": "38e23eb9-dd9d-4d07-b192-2edc809e8913",
+      "productId": "2",
+      "reviewerName": "Michal",
+      "rating": 5,
+      "comment": "nice! \ni love it very mach!\nthank you!",
+      "date": "2025-06-12T12:54:48.300Z",
+      "userId": "c77bb"
+    },
+    {
+      "id": "e0ca27c4-a003-4a11-a1b6-7f35c94d2867",
+      "productId": "3",
+      "reviewerName": "MIHCAL",
+      "rating": 4,
+      "comment": "VERY NICE!",
+      "date": "2025-06-12T16:51:06.481Z",
+      "userId": "c77bb"
+    },
+    {
+      "id": "6cd63489-2438-4428-b1b9-02e10c132193",
+      "productId": "59a3",
+      "reviewerName": "anonimi",
+      "rating": 5,
+      "comment": "WOOWWW",
+      "date": "2025-07-04T08:03:54.613Z",
+      "userId": "6c3f"
+    }
+  ]
+}
